@@ -6,6 +6,6 @@ import { tanstackRouter } from "@tanstack/router-plugin/vite";
 
 // GitHub Pages serves the site from /<repo-name>/. Override with BASE_PATH if you add a custom domain ("/").
 export default defineConfig({
-  base: process.env["BASE_PATH"] ?? "/oak-and-ink-library/",
+  base: process.env["BASE_PATH"] ?? "/pamela-library/",
   plugins: [tanstackRouter({ target: "react", autoCodeSplitting: true }), react(), tailwindcss(), tsconfigPaths()],
 });
